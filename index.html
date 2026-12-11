@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Signal Rescue | Level 3 | Maths</title>
+<link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+<main id="stage" data-screen="intro">
+  <header class="top">
+    <div class="course">Maths</div>
+    <div class="ilm" id="ilmIndicator"></div>
+    <img class="logo" src="img/ulipsu-logo.png" alt="Ulipsu">
+  </header>
+  <section class="app">
+    <div class="map" id="map" role="img"></div>
+    <div class="radio" id="radio"></div>
+  </section>
+  <footer class="footer">
+    <button class="btn quiet" id="helpBtn">Help</button>
+    <button class="btn quiet" id="soundBtn" aria-pressed="false">Sound: Off</button>
+    <span class="grow"></span>
+    <button class="btn go" id="nextBtn">Start assessment</button>
+  </footer>
+  <div class="overlay" id="overlay" hidden>
+    <div class="dialog" role="dialog" aria-modal="true" aria-labelledby="dialogTitle">
+      <h2 id="dialogTitle">How to answer</h2>
+      <p>Read the question while the signal comes in. Then choose one channel and select Next.</p>
+      <p>Every answer traces one part of a circle on the map. The circle shows questions answered, not whether they are correct.</p>
+      <p>Your answer locks when you move forward. You cannot return to an earlier question. After questions 6, 12 and 18 you will reach a milestone. Submit at the end to see your score.</p>
+      <button class="btn go" id="closeDialog">Got it</button>
+    </div>
+  </div>
+</main>
+<audio id="bgm" src="audio/bgm.wav" preload="auto" loop></audio>
+<script src="js/questions.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
